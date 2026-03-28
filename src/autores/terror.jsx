@@ -1,0 +1,1 @@
+export const terror=[{nombre: "H.P. Lovecraft"}, {nombre: "Mary Shelley"}, {nombre: "Stephen King"}];
