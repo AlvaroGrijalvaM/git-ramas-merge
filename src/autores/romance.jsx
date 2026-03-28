@@ -1,0 +1,1 @@
+export const romance=[{nombre: "Elísabet Benavent"}, {nombre: "Alice Kellen"}, {nombre: "Julia Quinn"}];
