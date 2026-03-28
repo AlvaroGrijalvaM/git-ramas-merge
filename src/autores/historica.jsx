@@ -1,0 +1,1 @@
+export const historica=[{nombre: "Santiago Posteguillo"}, {nombre: "Ken Follett"}, {nombre: "Matilde Asensi"}];
