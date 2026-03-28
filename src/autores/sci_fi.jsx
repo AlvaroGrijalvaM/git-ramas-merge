@@ -1,0 +1,1 @@
+export const sci_fi=[{nombre: "Philip K. Dick"}, {nombre: "H.G. Wells"}, {nombre: "Aldous Huxley"}];
