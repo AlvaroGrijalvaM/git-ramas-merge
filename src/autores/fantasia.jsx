@@ -1,0 +1,1 @@
+export const fantasia=[{nombre: "J.R.R. Tolkien"}, {nombre: "C.S. Lewis"}, {nombre: "Andrzej Sapkowski"}];
